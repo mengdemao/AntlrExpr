@@ -1,8 +1,8 @@
 [requires]
-fmt/12.1.0
-gtest/1.17.0
-benchmark/1.9.4
-boost/1.90.0
+fmt/12.2.1
+gtest/1.18.0
+benchmark/1.10.0
+boost/1.91.0
 antlr4-cppruntime/4.13.2
 
 [generators]
